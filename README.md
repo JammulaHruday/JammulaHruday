@@ -27,7 +27,7 @@ My primary focus is on understanding hardware specifications from first principl
 - ✅ Building **testbenches and UVM environments** (driver, sequencer, monitor, scoreboard) to validate functionality
 - 🌊 Debugging designs through **waveform analysis and expected-versus-actual behavior**
 - 🚌 Exploring **UART, APB and AXI** design and verification
-- 🛠️ Running and debugging simulations using **Questasim and Synopsys VCS**
+- 🛠️ Running and debugging simulations using **QuestaSim and Synopsys VCS**
 - 📘 Strengthening my knowledge of **SystemVerilog and verification methodology**
 
 
@@ -39,9 +39,9 @@ My primary focus is on understanding hardware specifications from first principl
 | 🧠 **Digital Design** | Define combinational logic, sequential logic, and state transitions |
 | ✍️ **RTL Implementation** | Write clear, readable, synthesizable Verilog/SystemVerilog |
 | 🧪 **Testbench Development** | Generate stimulus (UVM sequences) and define expected behavior |
-| ▶️ **Simulation** | Compile and run functional simulations using **EDA Playground, Questasim and Synopsys VCS** |
-| ✅ **Functional Verification** | Check outputs, and corner cases |
-| 🌊 **Debugging** | Analyze waveforms, and identify mismatches |
+| ▶️ **Simulation** | Compile and run functional simulations using **EDA Playground, QuestaSim and Synopsys VCS** |
+| ✅ **Functional Verification** | Check outputs and corner cases |
+| 🌊 **Debugging** | Analyze waveforms and identify mismatches |
 
 
 ## 🛠️ Technical Skills
@@ -90,7 +90,8 @@ My primary focus is on understanding hardware specifications from first principl
 ![ModelSim](https://img.shields.io/badge/ModelSim-0f2027?style=flat-square)
 ![Vivado](https://img.shields.io/badge/Vivado-0f2027?style=flat-square&logo=xilinx&logoColor=00E5FF)
 ![EDAPlayground](https://img.shields.io/badge/EDA_Playground-0f2027?style=flat-square)
-![NCLaunch](https://img.shields.io/badge/Cadence_NCLaunch-0f2027?style=flat-square)
+![QuestaSim](https://img.shields.io/badge/QuestaSim-0f2027?style=flat-square)
+![Synopsys VCS](https://img.shields.io/badge/Synopsys_VCS-0f2027?style=flat-square)
 
 </details>
 
@@ -109,7 +110,7 @@ My primary focus is on understanding hardware specifications from first principl
 ## 🎯 Currently Learning
 
 - 📘 **SystemVerilog** — advanced verification constructs and coding patterns
-- 🚌 **AMBA APB & AXI** — deeper protocol timing and edge-case handling
+- 🚌 **AMBA APB & AXI and UART** — deeper protocol understanding
 - 🧪 **UVM methodology** — refining reusable testbenches, scoreboards, and functional coverage
 - ✍️ **Advanced RTL design** — clean parameterization and synthesis-friendly coding styles
 
@@ -118,7 +119,7 @@ My primary focus is on understanding hardware specifications from first principl
 
 <div align="center">
 
-`Digital Logic` → `Verilog` → `Pipelined RTL` → `Testbenches` → `AMBA APB / AXI` → `SystemVerilog` → `UVM Verification`
+`Digital Logic` → `Verilog` → `RTL Design` → `Memory & FIFO` → `Testbenches` → `SystemVerilog` → `Functional/Formal Verification` → `UVM Verification`
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2&width=1000" width="100%" alt="" />
 
@@ -134,7 +135,7 @@ This represents a **progressive learning path** built through **coursework, self
 - ⏱️ Make clocking, reset behavior, and sequential timing explicit.
 - ✅ Verify functionality—not just successful compilation.
 - 🌊 Debug using waveform evidence and simulation logs.
-- 🎯 Consider corner cases, handshakes, and unexpected input sequences.
+- 🎯 Consider corner cases and unexpected input sequences.
 - 🔍 Compare actual behavior against expected behavior.
 
 
@@ -149,6 +150,13 @@ This represents a **progressive learning path** built through **coursework, self
 ![Most used languages](https://github-readme-stats.shion.dev/api/top-langs/?username=JammulaHruday&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 </div>
+
+## 🎓 Education
+
+**B.Tech — Electronics and Communication Engineering**  
+Vasireddy Venkatadri Institute of Technology (VVIT)  
+`2022 – 2026` | **CGPA: 8.38/10**
+
 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2&width=1000" width="100%" alt="" />
