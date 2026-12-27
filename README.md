@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=JAMMULA%20HRUDAY&fontSize=42&fontColor=00E5FF&animation=fadeIn&fontAlignY=45" width="100%"/>
 
 
-`Verilog` • `SystemVerilog` • `RTL Design` • `Functional Verification` • `UVM` • `AMBA APB / AXI`
+`Verilog` • `SystemVerilog` • `RTL Design` • `Functional/Formal Verification` • `UVM` 
 
 [![Email](https://img.shields.io/badge/Email-jammulahruday%40gmail.com-0f2027?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=0f2027)](mailto:jammulahruday@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jammulahruday-0f2027?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=0f2027)](https://www.linkedin.com/in/jammulahruday)
@@ -23,11 +23,12 @@ I'm an aspiring **RTL Design & Verification Engineer**, building a strong founda
 My primary focus is on understanding hardware specifications from first principles, mapping RTL constructs directly to physical logic elements, and verifying design behavior through simulation and waveform analysis.
 
 - ✍️ Developing **combinational and sequential RTL** using Verilog/SystemVerilog
-- 🧩 Designing **pipelined arithmetic circuits, memory-mapped peripherals, and protocol logic**
+- 🧩 Working with **FSMs, ALUs, counters, FIFOs, memories, and interface modules**
 - ✅ Building **testbenches and UVM environments** (driver, sequencer, monitor, scoreboard) to validate functionality
-- 🌊 Debugging designs through **waveform analysis, transaction handshakes, and timeout checks**
-- 🚌 Implementing and verifying **AMBA APB** and **AXI** bus protocols
-- 🛠️ Running and debugging simulations using **Synopsys VCS**
+- 🌊 Debugging designs through **waveform analysis and expected-versus-actual behavior**
+- 🚌 Exploring **UART, APB and AXI** design and verification
+- 🛠️ Running and debugging simulations using **Questasim and Synopsys VCS**
+- 📘 Strengthening my knowledge of **SystemVerilog and verification methodology**
 
 
 ## ⚡ RTL Design & Verification Workflow
@@ -35,12 +36,12 @@ My primary focus is on understanding hardware specifications from first principl
 | Stage | Focus |
 |:---:|:---|
 | 📋 **Specification** | Understand functionality, bus protocol rules, clocking, and reset behavior |
-| 🧠 **Digital Design** | Define combinational paths, sequential D flip-flop stages, and state transitions |
+| 🧠 **Digital Design** | Define combinational logic, sequential logic, and state transitions |
 | ✍️ **RTL Implementation** | Write clear, readable, synthesizable Verilog/SystemVerilog |
-| 🧪 **Testbench Development** | Generate stimulus (`@negedge` timing, UVM sequences) and define expected behavior |
-| ▶️ **Simulation** | Compile and run functional simulations using **Synopsys VCS** |
-| ✅ **Functional Verification** | Check outputs, bus handshakes, memory writes, and corner cases |
-| 🌊 **Debugging** | Analyze waveforms, resolve null-object/timeout issues, and refine the design |
+| 🧪 **Testbench Development** | Generate stimulus (UVM sequences) and define expected behavior |
+| ▶️ **Simulation** | Compile and run functional simulations using **EDA Playground, Questasim and Synopsys VCS** |
+| ✅ **Functional Verification** | Check outputs, and corner cases |
+| 🌊 **Debugging** | Analyze waveforms, and identify mismatches |
 
 
 ## 🛠️ Technical Skills
@@ -52,64 +53,57 @@ My primary focus is on understanding hardware specifications from first principl
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-0f2027?style=flat-square)
 ![Combinational](https://img.shields.io/badge/Combinational_Logic-0f2027?style=flat-square)
 ![Sequential](https://img.shields.io/badge/Sequential_Logic-0f2027?style=flat-square)
-![Pipelining](https://img.shields.io/badge/Pipelined_Architecture-0f2027?style=flat-square)
-![DFlipFlop](https://img.shields.io/badge/D_Flip--Flop_Stages-0f2027?style=flat-square)
-![MemoryMappedIO](https://img.shields.io/badge/Memory--Mapped_IO-0f2027?style=flat-square)
+![FSM](https://img.shields.io/badge/FSM_Design-0f2027?style=flat-square)
+![ParameterizedRTL](https://img.shields.io/badge/Parameterized_RTL-0f2027?style=flat-square)
+![ALU](https://img.shields.io/badge/ALU-0f2027?style=flat-square)
+![Counters](https://img.shields.io/badge/Counters-0f2027?style=flat-square)
+![ShiftRegisters](https://img.shields.io/badge/Shift_Registers-0f2027?style=flat-square)
+![Multiplexers](https://img.shields.io/badge/Multiplexers-0f2027?style=flat-square)
+![COA](https://img.shields.io/badge/Computer_Organization-0f2027?style=flat-square)
 
 </details>
 
 <details open>
 <summary><b>🔹 Functional Verification</b></summary>
 
-![UVM](https://img.shields.io/badge/UVM-0f2027?style=flat-square)
 ![Testbench](https://img.shields.io/badge/Testbench_Development-0f2027?style=flat-square)
-![NegedgeTiming](https://img.shields.io/badge/Testbench_Timing_(@negedge)-0f2027?style=flat-square)
+![SelfChecking](https://img.shields.io/badge/Self--Checking_Testbenches-0f2027?style=flat-square)
 ![FunctionalVerification](https://img.shields.io/badge/Functional_Verification-0f2027?style=flat-square)
 ![Simulation](https://img.shields.io/badge/RTL_Simulation-0f2027?style=flat-square)
-![Waveform](https://img.shields.io/badge/Waveform_Debugging-0f2027?style=flat-square)
+![Waveform](https://img.shields.io/badge/Waveform_Analysis-0f2027?style=flat-square)
+![Debugging](https://img.shields.io/badge/Simulation--Based_Debugging-0f2027?style=flat-square)
 
 </details>
 
 <details open>
-<summary><b>🔹 Protocols & Interfaces</b></summary>
+<summary><b>🔹 Interfaces & Digital Building Blocks</b></summary>
 
-![APB](https://img.shields.io/badge/AMBA_APB-0f2027?style=flat-square)
-![PSTRB](https://img.shields.io/badge/Byte--Strobe_(PSTRB)-0f2027?style=flat-square)
-![PPROT](https://img.shields.io/badge/Protection_(PPROT)-0f2027?style=flat-square)
-![AXI](https://img.shields.io/badge/AXI-0f2027?style=flat-square)
-
+![UART](https://img.shields.io/badge/UART-0f2027?style=flat-square)
+![APB](https://img.shields.io/badge/APB-0f2027?style=flat-square)
+![FIFO](https://img.shields.io/badge/FIFO-0f2027?style=flat-square)
+![RAM](https://img.shields.io/badge/RAM_/_Memory-0f2027?style=flat-square)
 </details>
 
 <details open>
 <summary><b>🔹 Simulation & EDA Tools</b></summary>
 
-![SynopsysVCS](https://img.shields.io/badge/Synopsys_VCS-0f2027?style=flat-square)
+![ModelSim](https://img.shields.io/badge/ModelSim-0f2027?style=flat-square)
+![Vivado](https://img.shields.io/badge/Vivado-0f2027?style=flat-square&logo=xilinx&logoColor=00E5FF)
+![EDAPlayground](https://img.shields.io/badge/EDA_Playground-0f2027?style=flat-square)
+![NCLaunch](https://img.shields.io/badge/Cadence_NCLaunch-0f2027?style=flat-square)
 
 </details>
 
 <details open>
-<summary><b>🔹 Development Environment</b></summary>
+<summary><b>🔹 Programming & Development Environment</b></summary>
 
+![Python](https://img.shields.io/badge/Python-0f2027?style=flat-square&logo=python&logoColor=00E5FF)
+![Linux](https://img.shields.io/badge/Linux-0f2027?style=flat-square&logo=linux&logoColor=00E5FF)
 ![Git](https://img.shields.io/badge/Git-0f2027?style=flat-square&logo=git&logoColor=00E5FF)
 ![GitHub](https://img.shields.io/badge/GitHub-0f2027?style=flat-square&logo=github&logoColor=00E5FF)
+![GVim](https://img.shields.io/badge/GVim-0f2027?style=flat-square&logo=vim&logoColor=00E5FF)
 
 </details>
-
-
-## 🔥 Featured Project — [Pipelined Adder](https://github.com/JammulaHruday/Pipelined_Adder)
-
-- 🧩 **Multi-stage pipelined arithmetic unit** implemented in **Verilog HDL**
-- ⏱️ Uses **sequential D flip-flop stages** to break up the critical path and improve throughput
-- ✅ Verified functional correctness across clock cycles using a dedicated **Verilog testbench (`@negedge` stimulus timing)**
-- 🔗 **Repository:** [JammulaHruday/Pipelined_Adder](https://github.com/JammulaHruday/Pipelined_Adder)
-
-
-## 📁 Other RTL Design & Verification Projects
-
-| Project | RTL Design Focus | Verification Focus |
-|:---|:---|:---|
-| 🚌 **Memory-Mapped AMBA APB Peripheral** | APB slave design with byte-strobe indexed writes (`PSTRB`) and `PPROT` protection signaling | Protocol-compliant read/write and byte-lane verification |
-| 🧪 **UVM Verification Environment (AXI / APB)** | Bus interface modeling and transaction-level architecture | UVM testbench (driver, sequencer, monitor) simulated and debugged in Synopsys VCS |
 
 
 ## 🎯 Currently Learning
@@ -133,7 +127,7 @@ My primary focus is on understanding hardware specifications from first principl
 This represents a **progressive learning path** built through **coursework, self-study, hands-on projects, and simulation debugging**.
 
 
-## 🧠 Engineering Mindset
+## 🧠 Design & Verification Engineering Mindset
 
 - 📋 **Understand the specification and hardware mapping before writing RTL.**
 - ✍️ Write clear, readable, and synthesizable code.
@@ -161,7 +155,6 @@ This represents a **progressive learning path** built through **coursework, self
 
 <div align="center">
 
-### 🤝 Let's design and verify reliable digital hardware.
 
 **RTL Design • Functional Verification • Continuous Learning**
 
