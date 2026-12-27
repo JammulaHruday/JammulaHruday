@@ -1,20 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=JAMMULA%20HRUDAY&fontSize=42&fontColor=00E5FF&animation=fadeIn&fontAlignY=45" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F1B,50:13332C,100:1E4D42&height=220&section=header&text=JAMMULA%20HRUDAY&fontSize=42&fontColor=34D399&animation=fadeIn&fontAlignY=45" width="100%"/>
 
 
 `Verilog` • `SystemVerilog` • `RTL Design` • `Functional/Formal Verification` • `UVM` 
 
-[![Email](https://img.shields.io/badge/Email-jammulahruday%40gmail.com-0f2027?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=0f2027)](mailto:jammulahruday@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jammulahruday-0f2027?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=0f2027)](https://www.linkedin.com/in/jammulahruday)
-[![GitHub](https://img.shields.io/badge/GitHub-JammulaHruday-0f2027?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=0f2027)](https://github.com/JammulaHruday)
+[![Email](https://img.shields.io/badge/Email-jammulahruday%40gmail.com-0B1F1B?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=0B1F1B)](mailto:jammulahruday@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jammulahruday-0B1F1B?style=for-the-badge&logo=linkedin&logoColor=34D399&labelColor=0B1F1B)](https://www.linkedin.com/in/jammulahruday)
+[![GitHub](https://img.shields.io/badge/GitHub-JammulaHruday-0B1F1B?style=for-the-badge&logo=github&logoColor=34D399&labelColor=0B1F1B)](https://github.com/JammulaHruday)
 
-[![HRUDAY: Aspiring RTL Design & Verification Engineer](https://ascii.rest/banner/JAMMULA%20HRUDAY.svg?color=e5534b,4493f8&shadow=single&fill=block&tagline=Aspiring%20RTL%20Design%20%26%20Verification%20Engineer&size=l&bg=0d1117)](https://ascii.rest/banner/)
+[![HRUDAY: Aspiring RTL Design & Verification Engineer](https://ascii.rest/banner/JAMMULA%20HRUDAY.svg?color=34D399,A7F3D0&shadow=single&fill=block&tagline=Aspiring%20RTL%20Design%20%26%20Verification%20Engineer&size=l&bg=0d1117)](https://ascii.rest/banner/)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2&width=1000" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F1B,50:34D399,100:0B1F1B&height=2&width=1000" width="100%" alt="" />
 
 </div>
-
 
 ## 🔷 About Me
 
@@ -159,17 +158,17 @@ Vasireddy Venkatadri Institute of Technology (VVIT)
 
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2&width=1000" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F1B,100:2c5364&height=2&width=1000" width="100%" alt="" />
 
 <div align="center">
 
 
 **RTL Design • Functional Verification • Continuous Learning**
 
-[![Email](https://img.shields.io/badge/Email-jammulahruday%40gmail.com-0f2027?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=0f2027)](mailto:jammulahruday@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jammulahruday-0f2027?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=0f2027)](https://www.linkedin.com/in/jammulahruday)
-[![GitHub](https://img.shields.io/badge/GitHub-JammulaHruday-0f2027?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=0f2027)](https://github.com/JammulaHruday)
+[![Email](https://img.shields.io/badge/Email-jammulahruday%40gmail.com-0B1F1B?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=0B1F1B)](mailto:jammulahruday@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jammulahruday-0B1F1B?style=for-the-badge&logo=linkedin&logoColor=34D399&labelColor=0B1F1B)](https://www.linkedin.com/in/jammulahruday)
+[![GitHub](https://img.shields.io/badge/GitHub-JammulaHruday-0B1F1B?style=for-the-badge&logo=github&logoColor=34D399&labelColor=0B1F1B)](https://github.com/JammulaHruday)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=180&section=footer&text=Thanks%20for%20Visiting!&fontSize=32&fontColor=00E5FF&animation=fadeIn&fontAlignY=75" width="100%" alt="Thanks for visiting!" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E4D42,50:13332C,100:0B1F1B&height=180&section=footer&text=Thanks%20for%20Visiting!&fontSize=32&fontColor=34D399&animation=fadeIn&fontAlignY=75" width="100%" alt="Thanks for visiting!" />
 
 </div>
