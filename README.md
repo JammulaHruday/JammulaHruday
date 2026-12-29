@@ -137,7 +137,7 @@ This represents a **progressive learning path** built through **coursework, self
 - 🎯 Consider corner cases and unexpected input sequences.
 - 🔍 Compare actual behavior against expected behavior.
 
-
+<!--
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -149,6 +149,20 @@ This represents a **progressive learning path** built through **coursework, self
 ![Most used languages](https://github-readme-stats.shion.dev/api/top-langs/?username=JammulaHruday&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 </div>
+-->
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub statistics](https://github-stats-extended.vercel.app/api?username=JammulaHruday&theme=dark&hide_border=false&include_all_commits=false&count_private=false&cache_seconds=14400)
+
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=JammulaHruday&theme=dark&hide_border=false)
+
+![Most used languages](https://github-stats-extended.vercel.app/api/top-langs/?username=JammulaHruday&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact&cache_seconds=14400)
+
+</div>
+
 
 ## 🎓 Education
 
